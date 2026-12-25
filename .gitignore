@@ -1,0 +1,15 @@
+# Intermediate / large binary files
+*.fastq
+*.fastq.gz
+*.bam
+*.bam.bai
+*.sam
+*.RDS
+.Rhistory
+.RData
+__pycache__/
+.DS_Store
+02_reference/*.gff
+02_reference/*.fa
+02_reference/*.fasta
+09_downstream_R/output/rdata/
